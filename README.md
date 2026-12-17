@@ -38,3 +38,11 @@ Console.WriteLine(formatter.Format(fiveMinutesAgo)); // "5 минут назад
 
 var tomorrow = DateTimeOffset.Now.AddDays(1).AddHours(3);
 Console.WriteLine(formatter.Format(tomorrow)); // "завтра в 03:00" / "tomorrow at 03:00"
+```
+
+
+---
+
+## 📄 License
+
+This project is licensed under the [MIT License](LICENSE).
