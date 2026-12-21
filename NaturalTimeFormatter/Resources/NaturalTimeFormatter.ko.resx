@@ -33,7 +33,6 @@
 	<data name="YearsAgo" xml:space="preserve"><value>{0}년 전</value></data>
 	<data name="InYear" xml:space="preserve"><value>1년 후</value></data>
 	<data name="InYears" xml:space="preserve"><value>{0}년 후</value></data>
-	<data name="DayOfWeekAt" xml:space="preserve"><value>{0} {1}</value></data>
 	<data name="DateTimeFormat" xml:space="preserve"><value>yyyy년 M월 d일 HH:mm</value></data>
 	<data name="MinuteAgo" xml:space="preserve"><value>1분 전</value></data>
 	<data name="InMinute" xml:space="preserve"><value>1분 후</value></data>
@@ -42,4 +41,11 @@
 	<data name="WeeksAgo" xml:space="preserve"><value>{0}주 전</value></data>
 	<data name="InWeek" xml:space="preserve"><value>1주 후</value></data>
 	<data name="InWeeks" xml:space="preserve"><value>{0}주 후</value></data>
+	<data name="DayOfWeekAt_Monday" xml:space="preserve"><value>월요일 {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday" xml:space="preserve"><value>화요일 {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday" xml:space="preserve"><value>수요일 {0}</value></data>
+	<data name="DayOfWeekAt_Thursday" xml:space="preserve"><value>목요일 {0}</value></data>
+	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>금요일 {0}</value></data>
+	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>토요일 {0}</value></data>
+	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>일요일 {0}</value></data>
 </root>

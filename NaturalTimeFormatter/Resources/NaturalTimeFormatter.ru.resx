@@ -33,7 +33,6 @@
 	<data name="YearsAgo"><value>{0} лет назад</value></data>
 	<data name="InYear"><value>через год</value></data>
 	<data name="InYears"><value>через {0} лет</value></data>
-	<data name="DayOfWeekAt"><value>{0} в {1}</value></data>
 	<data name="DateTimeFormat"><value>d MMM yyyy 'в' HH:mm</value></data>
 	<data name="MinuteAgo"><value>минуту назад</value></data>
 	<data name="InMinute"><value>через минуту</value></data>
@@ -66,4 +65,11 @@
 	<data name="InMonths_Few"><value>через {0} месяца</value></data>
 	<data name="YearsAgo_Few"><value>{0} года назад</value></data>
 	<data name="InYears_Few"><value>через {0} года</value></data>
+	<data name="DayOfWeekAt_Monday"><value>в понедельник в {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday"><value>во вторник в {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday"><value>в среду в {0}</value></data>
+	<data name="DayOfWeekAt_Thursday"><value>в четверг в {0}</value></data>
+	<data name="DayOfWeekAt_Friday"><value>в пятницу в {0}</value></data>
+	<data name="DayOfWeekAt_Saturday"><value>в субботу в {0}</value></data>
+	<data name="DayOfWeekAt_Sunday"><value>в воскресенье в {0}</value></data>
 </root>

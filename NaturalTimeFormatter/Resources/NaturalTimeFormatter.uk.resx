@@ -33,7 +33,6 @@
 	<data name="YearsAgo" xml:space="preserve"><value>{0} років тому</value></data>
 	<data name="InYear" xml:space="preserve"><value>через рік</value></data>
 	<data name="InYears" xml:space="preserve"><value>через {0} років</value></data>
-	<data name="DayOfWeekAt" xml:space="preserve"><value>{0} о {1}</value></data>
 	<data name="DateTimeFormat" xml:space="preserve"><value>d MMM yyyy 'о' HH:mm</value></data>
 	<data name="MinuteAgo" xml:space="preserve"><value>хвилину тому</value></data>
 	<data name="InMinute" xml:space="preserve"><value>через хвилину</value></data>
@@ -66,4 +65,11 @@
 	<data name="InMonths_Few" xml:space="preserve"><value>через {0} місяці</value></data>
 	<data name="YearsAgo_Few" xml:space="preserve"><value>{0} роки тому</value></data>
 	<data name="InYears_Few" xml:space="preserve"><value>через {0} роки</value></data>
+	<data name="DayOfWeekAt_Monday" xml:space="preserve"><value>у понеділок о {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday" xml:space="preserve"><value>у вівторок о {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday" xml:space="preserve"><value>у середу о {0}</value></data>
+	<data name="DayOfWeekAt_Thursday" xml:space="preserve"><value>у четвер о {0}</value></data>
+	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>у п'ятницю о {0}</value></data>
+	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>у суботу о {0}</value></data>
+	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>у неділю о {0}</value></data>
 </root>

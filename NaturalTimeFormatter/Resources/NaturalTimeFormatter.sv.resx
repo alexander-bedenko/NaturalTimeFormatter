@@ -33,7 +33,6 @@
 	<data name="YearsAgo" xml:space="preserve"><value>för {0} år sedan</value></data>
 	<data name="InYear" xml:space="preserve"><value>om ett år</value></data>
 	<data name="InYears" xml:space="preserve"><value>om {0} år</value></data>
-	<data name="DayOfWeekAt" xml:space="preserve"><value>{0} kl. {1}</value></data>
 	<data name="DateTimeFormat" xml:space="preserve"><value>d MMM yyyy 'kl.' HH:mm</value></data>
 	<data name="MinuteAgo" xml:space="preserve"><value>för en minut sedan</value></data>
 	<data name="InMinute" xml:space="preserve"><value>om en minut</value></data>
@@ -42,4 +41,11 @@
 	<data name="WeeksAgo" xml:space="preserve"><value>för {0} veckor sedan</value></data>
 	<data name="InWeek" xml:space="preserve"><value>om en vecka</value></data>
 	<data name="InWeeks" xml:space="preserve"><value>om {0} veckor</value></data>
+	<data name="DayOfWeekAt_Monday" xml:space="preserve"><value>måndag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday" xml:space="preserve"><value>tisdag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday" xml:space="preserve"><value>onsdag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Thursday" xml:space="preserve"><value>torsdag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>fredag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>lördag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>söndag kl. {0}</value></data>
 </root>

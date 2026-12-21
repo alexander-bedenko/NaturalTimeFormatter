@@ -23,22 +23,49 @@ Fully localized and suitable for use in:
 - 🔢 Correct plural forms for Slavic languages (ru, uk, be, pl, cs) (`1 минуту`, `2 минуты`, `5 минут`)
 - 🌍 Localization support (currently: `ru`, `en`, `de`, `pl`, `fr`, `es`, `it`, `nl`, `be`, `uk`, `cs`, `pt`, `sv`, `fi`, `tr`, `ko`, `ja`, `zh`; unknown cultures fall back to English)
 - 🧩 Extensible formatter interface
+- 📅 Optional day-of-week (`on Friday at 14:20`, `в пятницу в 14:20`) and full-date modes
 - 💡 Suitable for both frontend and backend projects
 - 📦 Lightweight — no external dependencies
+- 🖥️ Targets .NET 8 and .NET Standard 2.0 (.NET Framework 4.6.1+, Mono, Unity, Xamarin)
 
 ---
 
 ## 🔧 Example Usage
 
 ```csharp
-var formatter = NaturalTime.CreateFormatter(culture);
+var formatter = NaturalTime.CreateFormatter(new CultureInfo("ru"));
 
-var fiveMinutesAgo = DateTimeOffset.Now.AddMinutes(-5);
-Console.WriteLine(formatter.Format(fiveMinutesAgo)); // "5 минут назад" / "5 minutes ago"
+Console.WriteLine(formatter.Format(DateTimeOffset.Now.AddMinutes(-5))); // "5 минут назад"
+Console.WriteLine(formatter.Format(DateTimeOffset.Now.AddHours(-2)));   // "2 часа назад"
 
-var tomorrow = DateTimeOffset.Now.AddDays(1).AddHours(3);
-Console.WriteLine(formatter.Format(tomorrow)); // "завтра в 03:00" / "tomorrow at 03:00"
+// Pass a reference time to format relative to something other than now:
+var now = new DateTimeOffset(2025, 6, 15, 12, 0, 0, TimeSpan.Zero);
+Console.WriteLine(formatter.Format(now.AddDays(1), now));               // "завтра в 12:00"
 ```
+
+---
+
+## ⚙️ Options
+
+```csharp
+var formatter = NaturalTime.CreateFormatter(new CultureInfo("en"), new NaturalTimeOptions
+{
+    // 3–6 calendar days away: "on Friday at 14:20" instead of "3 days ago"
+    UseDayOfWeek = true,
+
+    // A year or more away: "11 May 2024 at 12:00" instead of "a year ago"
+    AbsoluteDateAfter = TimeSpan.FromDays(365),
+});
+
+// Or take the culture from the options (null = CultureInfo.CurrentUICulture):
+var german = NaturalTime.CreateFormatter(new NaturalTimeOptions { Language = "de" });
+```
+
+| Option | Default | Effect |
+|---|---|---|
+| `UseDayOfWeek` | `false` | Times 3–6 calendar days away are shown as a weekday with the time. |
+| `AbsoluteDateAfter` | `null` | Times at least this far away are shown as a full date in the culture's format. |
+| `Language` | `null` | Culture name used by `CreateFormatter(NaturalTimeOptions)`; `null` means the current UI culture. |
 
 
 ---

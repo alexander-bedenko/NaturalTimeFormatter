@@ -33,7 +33,6 @@
 	<data name="YearsAgo"><value>{0} anni fa</value></data>
 	<data name="InYear"><value>tra un anno</value></data>
 	<data name="InYears"><value>tra {0} anni</value></data>
-	<data name="DayOfWeekAt"><value>{0} alle {1}</value></data>
 	<data name="DateTimeFormat"><value>d MMM yyyy 'alle' HH:mm</value></data>
 	<data name="MinuteAgo"><value>un minuto fa</value></data>
 	<data name="InMinute"><value>tra un minuto</value></data>
@@ -42,4 +41,11 @@
 	<data name="WeeksAgo"><value>{0} settimane fa</value></data>
 	<data name="InWeek"><value>tra una settimana</value></data>
 	<data name="InWeeks"><value>tra {0} settimane</value></data>
+	<data name="DayOfWeekAt_Monday"><value>lunedì alle {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday"><value>martedì alle {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday"><value>mercoledì alle {0}</value></data>
+	<data name="DayOfWeekAt_Thursday"><value>giovedì alle {0}</value></data>
+	<data name="DayOfWeekAt_Friday"><value>venerdì alle {0}</value></data>
+	<data name="DayOfWeekAt_Saturday"><value>sabato alle {0}</value></data>
+	<data name="DayOfWeekAt_Sunday"><value>domenica alle {0}</value></data>
 </root>

@@ -33,7 +33,6 @@
 	<data name="YearsAgo" xml:space="preserve"><value>{0} 年前</value></data>
 	<data name="InYear" xml:space="preserve"><value>一年后</value></data>
 	<data name="InYears" xml:space="preserve"><value>{0} 年后</value></data>
-	<data name="DayOfWeekAt" xml:space="preserve"><value>{0} {1}</value></data>
 	<data name="DateTimeFormat" xml:space="preserve"><value>yyyy年M月d日 HH:mm</value></data>
 	<data name="MinuteAgo" xml:space="preserve"><value>一分钟前</value></data>
 	<data name="InMinute" xml:space="preserve"><value>一分钟后</value></data>
@@ -42,4 +41,11 @@
 	<data name="WeeksAgo" xml:space="preserve"><value>{0} 周前</value></data>
 	<data name="InWeek" xml:space="preserve"><value>一周后</value></data>
 	<data name="InWeeks" xml:space="preserve"><value>{0} 周后</value></data>
+	<data name="DayOfWeekAt_Monday" xml:space="preserve"><value>星期一 {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday" xml:space="preserve"><value>星期二 {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday" xml:space="preserve"><value>星期三 {0}</value></data>
+	<data name="DayOfWeekAt_Thursday" xml:space="preserve"><value>星期四 {0}</value></data>
+	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>星期五 {0}</value></data>
+	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>星期六 {0}</value></data>
+	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>星期日 {0}</value></data>
 </root>

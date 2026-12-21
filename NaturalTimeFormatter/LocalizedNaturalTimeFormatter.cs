@@ -1,20 +1,31 @@
 ﻿using System.Globalization;
 using System.Resources;
 using NaturalTimeFormatter.Interfaces;
+using NaturalTimeFormatter.Models;
 
 namespace NaturalTimeFormatter
 {
     public class LocalizedNaturalTimeFormatter : INaturalTimeFormatter
     {
-        private readonly ResourceManager _resources;
+        private static readonly ResourceManager _resources =
+            new ResourceManager("NaturalTimeFormatter.Resources.NaturalTimeFormatter", typeof(LocalizedNaturalTimeFormatter).Assembly);
+
         private readonly CultureInfo _culture;
         private readonly Func<int, string?> _pluralForm;
+        private readonly bool _useDayOfWeek;
+        private readonly TimeSpan? _absoluteDateAfter;
 
         public LocalizedNaturalTimeFormatter(CultureInfo culture)
+            : this(culture, null)
         {
-            _culture = culture;
-            _resources = new ResourceManager("NaturalTimeFormatter.Resources.NaturalTimeFormatter", typeof(LocalizedNaturalTimeFormatter).Assembly);
+        }
+
+        public LocalizedNaturalTimeFormatter(CultureInfo culture, NaturalTimeOptions? options)
+        {
+            _culture = culture ?? throw new ArgumentNullException(nameof(culture));
             _pluralForm = GetPluralRule(culture);
+            _useDayOfWeek = options?.UseDayOfWeek ?? false;
+            _absoluteDateAfter = options?.AbsoluteDateAfter;
         }
 
         private string _(string key) => _resources.GetString(key, _culture) ?? $"[{key}]";
@@ -80,6 +91,11 @@ namespace NaturalTimeFormatter
                 return _("JustNow");
             }
 
+            if (_absoluteDateAfter.HasValue && absDelta >= _absoluteDateAfter.Value)
+            {
+                return inputTime.ToString(_("DateTimeFormat"), _culture);
+            }
+
             if (absDelta.TotalMinutes < 60)
             {
                 var minutes = (int)absDelta.TotalMinutes;
@@ -114,6 +130,9 @@ namespace NaturalTimeFormatter
 
             if (inputDate == referenceDate.AddDays(2))
                 return string.Format(_("DayAfterTomorrowAt"), time);
+
+            if (_useDayOfWeek && Math.Abs((inputDate - referenceDate).TotalDays) < 7)
+                return string.Format(_($"DayOfWeekAt_{inputTime.DayOfWeek}"), time);
 
             if (absDelta.TotalDays < 7)
             {

@@ -33,7 +33,6 @@
 	<data name="YearsAgo" xml:space="preserve"><value>před {0} lety</value></data>
 	<data name="InYear" xml:space="preserve"><value>za rok</value></data>
 	<data name="InYears" xml:space="preserve"><value>za {0} let</value></data>
-	<data name="DayOfWeekAt" xml:space="preserve"><value>{0} v {1}</value></data>
 	<data name="DateTimeFormat" xml:space="preserve"><value>d. MMM yyyy 'v' HH:mm</value></data>
 	<data name="MinuteAgo" xml:space="preserve"><value>před minutou</value></data>
 	<data name="InMinute" xml:space="preserve"><value>za minutu</value></data>
@@ -48,4 +47,11 @@
 	<data name="InWeeks_Few" xml:space="preserve"><value>za {0} týdny</value></data>
 	<data name="InMonths_Few" xml:space="preserve"><value>za {0} měsíce</value></data>
 	<data name="InYears_Few" xml:space="preserve"><value>za {0} roky</value></data>
+	<data name="DayOfWeekAt_Monday" xml:space="preserve"><value>v pondělí v {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday" xml:space="preserve"><value>v úterý v {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday" xml:space="preserve"><value>ve středu v {0}</value></data>
+	<data name="DayOfWeekAt_Thursday" xml:space="preserve"><value>ve čtvrtek v {0}</value></data>
+	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>v pátek v {0}</value></data>
+	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>v sobotu v {0}</value></data>
+	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>v neděli v {0}</value></data>
 </root>

@@ -33,7 +33,6 @@
 	<data name="YearsAgo" xml:space="preserve"><value>há {0} anos</value></data>
 	<data name="InYear" xml:space="preserve"><value>em um ano</value></data>
 	<data name="InYears" xml:space="preserve"><value>em {0} anos</value></data>
-	<data name="DayOfWeekAt" xml:space="preserve"><value>{0} às {1}</value></data>
 	<data name="DateTimeFormat" xml:space="preserve"><value>d MMM yyyy 'às' HH:mm</value></data>
 	<data name="MinuteAgo" xml:space="preserve"><value>há um minuto</value></data>
 	<data name="InMinute" xml:space="preserve"><value>em um minuto</value></data>
@@ -42,4 +41,11 @@
 	<data name="WeeksAgo" xml:space="preserve"><value>há {0} semanas</value></data>
 	<data name="InWeek" xml:space="preserve"><value>em uma semana</value></data>
 	<data name="InWeeks" xml:space="preserve"><value>em {0} semanas</value></data>
+	<data name="DayOfWeekAt_Monday" xml:space="preserve"><value>na segunda-feira às {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday" xml:space="preserve"><value>na terça-feira às {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday" xml:space="preserve"><value>na quarta-feira às {0}</value></data>
+	<data name="DayOfWeekAt_Thursday" xml:space="preserve"><value>na quinta-feira às {0}</value></data>
+	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>na sexta-feira às {0}</value></data>
+	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>no sábado às {0}</value></data>
+	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>no domingo às {0}</value></data>
 </root>

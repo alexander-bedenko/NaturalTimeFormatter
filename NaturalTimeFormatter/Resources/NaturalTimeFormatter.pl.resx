@@ -33,7 +33,6 @@
 	<data name="YearsAgo"><value>{0} lat temu</value></data>
 	<data name="InYear"><value>za rok</value></data>
 	<data name="InYears"><value>za {0} lat</value></data>
-	<data name="DayOfWeekAt"><value>{0} o {1}</value></data>
 	<data name="DateTimeFormat"><value>d MMM yyyy 'o' HH:mm</value></data>
 	<data name="MinuteAgo"><value>minutę temu</value></data>
 	<data name="InMinute"><value>za minutę</value></data>
@@ -54,4 +53,11 @@
 	<data name="InMonths_Few"><value>za {0} miesiące</value></data>
 	<data name="YearsAgo_Few"><value>{0} lata temu</value></data>
 	<data name="InYears_Few"><value>za {0} lata</value></data>
+	<data name="DayOfWeekAt_Monday"><value>w poniedziałek o {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday"><value>we wtorek o {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday"><value>w środę o {0}</value></data>
+	<data name="DayOfWeekAt_Thursday"><value>w czwartek o {0}</value></data>
+	<data name="DayOfWeekAt_Friday"><value>w piątek o {0}</value></data>
+	<data name="DayOfWeekAt_Saturday"><value>w sobotę o {0}</value></data>
+	<data name="DayOfWeekAt_Sunday"><value>w niedzielę o {0}</value></data>
 </root>

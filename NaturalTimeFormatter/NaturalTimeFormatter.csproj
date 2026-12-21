@@ -1,14 +1,15 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFrameworks>netstandard2.0;net8.0</TargetFrameworks>
+    <LangVersion>latest</LangVersion>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
   <PropertyGroup>
     <PackageId>NaturalTimeFormatter</PackageId>
-    <Version>1.0.2</Version>
+    <Version>2.0.0</Version>
     <Authors>Alexander Bedenko</Authors>
     <Description>Formats DateTime in a human-friendly localized natural language form.</Description>
     <PackageTags>datetime localization natural human-friendly</PackageTags>
@@ -17,7 +18,7 @@
     <RepositoryUrl>https://github.com/alexander-bedenko/NaturalTimeFormatter</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
-    <PackageReleaseNotes>New phrases (a minute, day before yesterday, weeks); correct plural forms for ru/uk/be/pl/cs; new languages uk, pt, tr, cs, sv, fi; locale codes fixed (nl, be, zh, ja, ko); English fallback for unknown cultures.</PackageReleaseNotes>
+    <PackageReleaseNotes>New NaturalTimeOptions: UseDayOfWeek ("on Friday at 14:20", grammatical in all 18 languages) and AbsoluteDateAfter (full date for old times). Now targets netstandard2.0 as well as net8.0, so it works on .NET Framework 4.6.1+, Mono, Unity and Xamarin. Breaking: the DayOfWeekAt resource key was replaced by per-day keys.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>

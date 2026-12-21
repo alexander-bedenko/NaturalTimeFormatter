@@ -33,7 +33,6 @@
 	<data name="YearsAgo" xml:space="preserve"><value>{0} jaar geleden</value></data>
 	<data name="InYear" xml:space="preserve"><value>over een jaar</value></data>
 	<data name="InYears" xml:space="preserve"><value>over {0} jaar</value></data>
-	<data name="DayOfWeekAt" xml:space="preserve"><value>op {0} om {1}</value></data>
 	<data name="DateTimeFormat" xml:space="preserve"><value>d MMM yyyy 'om' HH:mm</value></data>
 	<data name="MinuteAgo" xml:space="preserve"><value>een minuut geleden</value></data>
 	<data name="InMinute" xml:space="preserve"><value>over een minuut</value></data>
@@ -42,4 +41,11 @@
 	<data name="WeeksAgo" xml:space="preserve"><value>{0} weken geleden</value></data>
 	<data name="InWeek" xml:space="preserve"><value>over een week</value></data>
 	<data name="InWeeks" xml:space="preserve"><value>over {0} weken</value></data>
+	<data name="DayOfWeekAt_Monday" xml:space="preserve"><value>op maandag om {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday" xml:space="preserve"><value>op dinsdag om {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday" xml:space="preserve"><value>op woensdag om {0}</value></data>
+	<data name="DayOfWeekAt_Thursday" xml:space="preserve"><value>op donderdag om {0}</value></data>
+	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>op vrijdag om {0}</value></data>
+	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>op zaterdag om {0}</value></data>
+	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>op zondag om {0}</value></data>
 </root>

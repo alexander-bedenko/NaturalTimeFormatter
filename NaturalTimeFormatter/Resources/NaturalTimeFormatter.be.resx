@@ -33,7 +33,6 @@
 	<data name="YearsAgo"><value>{0} гадоў таму</value></data>
 	<data name="InYear"><value>праз год</value></data>
 	<data name="InYears"><value>праз {0} гадоў</value></data>
-	<data name="DayOfWeekAt"><value>{0} у {1}</value></data>
 	<data name="DateTimeFormat"><value>d MMM yyyy 'у' HH:mm</value></data>
 	<data name="MinuteAgo"><value>хвіліну таму</value></data>
 	<data name="InMinute"><value>праз хвіліну</value></data>
@@ -66,4 +65,11 @@
 	<data name="InMonths_Few"><value>праз {0} месяцы</value></data>
 	<data name="YearsAgo_Few"><value>{0} гады таму</value></data>
 	<data name="InYears_Few"><value>праз {0} гады</value></data>
+	<data name="DayOfWeekAt_Monday"><value>у панядзелак у {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday"><value>у аўторак у {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday"><value>у сераду ў {0}</value></data>
+	<data name="DayOfWeekAt_Thursday"><value>у чацвер у {0}</value></data>
+	<data name="DayOfWeekAt_Friday"><value>у пятніцу ў {0}</value></data>
+	<data name="DayOfWeekAt_Saturday"><value>у суботу ў {0}</value></data>
+	<data name="DayOfWeekAt_Sunday"><value>у нядзелю ў {0}</value></data>
 </root>
