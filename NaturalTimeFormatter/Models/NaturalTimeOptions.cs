@@ -3,8 +3,8 @@
     public class NaturalTimeOptions
     {
         /// <summary>
-        /// The reference time to use for formatting. If null, the current time is used.
+        /// Culture name to format in, such as "ru" or "en-US". If null, the current UI culture is used.
         /// </summary>
-        public string Language { get; set; }
+        public string? Language { get; set; }
     }
 }

@@ -10,10 +10,12 @@ namespace NaturalTimeFormatter.UnitTests
             NaturalTime.CreateFormatter(new CultureInfo(culture)).Format(Now + offset, Now);
 
         [Fact]
-        public void ShouldFormatMinutesAgo()
+        public void ShouldUseCurrentTimeWhenNoReferenceGiven()
         {
             var formatter = NaturalTime.CreateFormatter(new CultureInfo("ru"));
-            var input = DateTimeOffset.Now.AddMinutes(-10);
+            // 30 s of slack inside the minute, so the result doesn't depend on
+            // how much time passes between this line and Format reading the clock.
+            var input = DateTimeOffset.Now.AddMinutes(-10).AddSeconds(-30);
             var output = formatter.Format(input);
             Assert.Equal("10 минут назад", output);
         }
