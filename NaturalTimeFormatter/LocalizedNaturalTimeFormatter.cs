@@ -79,8 +79,25 @@ namespace NaturalTimeFormatter
             }
         }
 
+        /// <summary>
+        /// Like ToOffset, but returns the value unchanged where ToOffset would throw
+        /// (within hours of DateTimeOffset.MinValue or MaxValue).
+        /// </summary>
+        private static DateTimeOffset ToOffsetOrSame(DateTimeOffset value, TimeSpan offset)
+        {
+            var ticks = value.UtcTicks + offset.Ticks;
+            return ticks < DateTime.MinValue.Ticks || ticks > DateTime.MaxValue.Ticks
+                ? value
+                : value.ToOffset(offset);
+        }
+
         public string Format(DateTimeOffset inputTime, DateTimeOffset? referenceTime = null)
         {
+            // Calendar days and clock times only make sense in one time zone: the reference's.
+            // For the local zone, ToLocalTime also applies the daylight saving rules of the input's date.
+            inputTime = referenceTime.HasValue
+                ? ToOffsetOrSame(inputTime, referenceTime.Value.Offset)
+                : inputTime.ToLocalTime();
             referenceTime ??= DateTimeOffset.Now;
             var delta = inputTime - referenceTime.Value;
             var isFuture = delta.TotalSeconds > 0;

@@ -43,6 +43,9 @@ var now = new DateTimeOffset(2025, 6, 15, 12, 0, 0, TimeSpan.Zero);
 Console.WriteLine(formatter.Format(now.AddDays(1), now));               // "завтра в 12:00"
 ```
 
+Times may use any UTC offset. Days and clock times are shown in the local time zone, or in the
+offset of the reference time if you pass one, so UTC values from a database work as they are.
+
 ---
 
 ## ⚙️ Options
