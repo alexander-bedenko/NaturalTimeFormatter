@@ -9,7 +9,7 @@
 
   <PropertyGroup>
     <PackageId>NaturalTimeFormatter</PackageId>
-    <Version>2.0.0</Version>
+    <Version>2.0.1</Version>
     <Authors>Alexander Bedenko</Authors>
     <Description>Formats DateTime in a human-friendly localized natural language form.</Description>
     <PackageTags>datetime localization natural human-friendly</PackageTags>
@@ -18,7 +18,7 @@
     <RepositoryUrl>https://github.com/alexander-bedenko/NaturalTimeFormatter</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
-    <PackageReleaseNotes>New NaturalTimeOptions: UseDayOfWeek ("on Friday at 14:20", grammatical in all 18 languages) and AbsoluteDateAfter (full date for old times). Now targets netstandard2.0 as well as net8.0, so it works on .NET Framework 4.6.1+, Mono, Unity and Xamarin. Breaking: the DayOfWeekAt resource key was replaced by per-day keys.</PackageReleaseNotes>
+    <PackageReleaseNotes>Fixed: times 360 to 364 days away now read "a year ago" / "in a year" instead of "12 months ago" / "in 12 months". Now tested on .NET 8, .NET 10 and .NET Framework 4.8.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>

@@ -148,7 +148,8 @@ namespace NaturalTimeFormatter
                 return Plural(isFuture ? "InWeeks" : "WeeksAgo", weeks);
             }
 
-            if (absDelta.TotalDays < 365)
+            // 12 months of 30 days: from here on it reads as a year, not "12 months".
+            if (absDelta.TotalDays < 360)
             {
                 var months = (int)(absDelta.TotalDays / 30);
                 if (months == 1)
@@ -156,7 +157,7 @@ namespace NaturalTimeFormatter
                 return Plural(isFuture ? "InMonths" : "MonthsAgo", months);
             }
 
-            var years = (int)(absDelta.TotalDays / 365);
+            var years = Math.Max(1, (int)(absDelta.TotalDays / 365));
             if (years == 1)
                 return _(isFuture ? "InYear" : "YearAgo");
             return Plural(isFuture ? "InYears" : "YearsAgo", years);
