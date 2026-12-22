@@ -26,7 +26,7 @@ Fully localized and suitable for use in:
 - 📅 Optional day-of-week (`on Friday at 14:20`, `в пятницу в 14:20`) and full-date modes
 - 💡 Suitable for both frontend and backend projects
 - 📦 Lightweight — no external dependencies
-- 🖥️ Targets .NET 8 and .NET Standard 2.0 (.NET Framework 4.6.1+, Mono, Unity, Xamarin)
+- 🖥️ Targets .NET 8 and .NET Standard 2.0; tested on .NET 8, .NET 10 and .NET Framework 4.8
 
 ---
 
