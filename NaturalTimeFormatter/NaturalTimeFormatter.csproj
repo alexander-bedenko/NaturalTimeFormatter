@@ -9,7 +9,7 @@
 
   <PropertyGroup>
     <PackageId>NaturalTimeFormatter</PackageId>
-    <Version>2.0.1</Version>
+    <Version>2.1.0</Version>
     <Authors>Alexander Bedenko</Authors>
     <Description>Formats DateTime in a human-friendly localized natural language form.</Description>
     <PackageTags>datetime localization natural human-friendly</PackageTags>
@@ -18,7 +18,7 @@
     <RepositoryUrl>https://github.com/alexander-bedenko/NaturalTimeFormatter</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
-    <PackageReleaseNotes>Fixed: times 360 to 364 days away now read "a year ago" / "in a year" instead of "12 months ago" / "in 12 months". Now tested on .NET 8, .NET 10 and .NET Framework 4.8.</PackageReleaseNotes>
+    <PackageReleaseNotes>With UseDayOfWeek, past dates now read "last Friday at 14:20" so they differ from upcoming ones ("on Friday at 14:20"), in all 18 languages.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>

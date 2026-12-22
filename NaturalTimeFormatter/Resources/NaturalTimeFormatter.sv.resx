@@ -41,11 +41,18 @@
 	<data name="WeeksAgo" xml:space="preserve"><value>för {0} veckor sedan</value></data>
 	<data name="InWeek" xml:space="preserve"><value>om en vecka</value></data>
 	<data name="InWeeks" xml:space="preserve"><value>om {0} veckor</value></data>
-	<data name="DayOfWeekAt_Monday" xml:space="preserve"><value>måndag kl. {0}</value></data>
-	<data name="DayOfWeekAt_Tuesday" xml:space="preserve"><value>tisdag kl. {0}</value></data>
-	<data name="DayOfWeekAt_Wednesday" xml:space="preserve"><value>onsdag kl. {0}</value></data>
-	<data name="DayOfWeekAt_Thursday" xml:space="preserve"><value>torsdag kl. {0}</value></data>
-	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>fredag kl. {0}</value></data>
-	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>lördag kl. {0}</value></data>
-	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>söndag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Monday" xml:space="preserve"><value>på måndag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Tuesday" xml:space="preserve"><value>på tisdag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Wednesday" xml:space="preserve"><value>på onsdag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Thursday" xml:space="preserve"><value>på torsdag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>på fredag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>på lördag kl. {0}</value></data>
+	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>på söndag kl. {0}</value></data>
+	<data name="LastDayOfWeekAt_Monday" xml:space="preserve"><value>i måndags kl. {0}</value></data>
+	<data name="LastDayOfWeekAt_Tuesday" xml:space="preserve"><value>i tisdags kl. {0}</value></data>
+	<data name="LastDayOfWeekAt_Wednesday" xml:space="preserve"><value>i onsdags kl. {0}</value></data>
+	<data name="LastDayOfWeekAt_Thursday" xml:space="preserve"><value>i torsdags kl. {0}</value></data>
+	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>i fredags kl. {0}</value></data>
+	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>i lördags kl. {0}</value></data>
+	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>i söndags kl. {0}</value></data>
 </root>

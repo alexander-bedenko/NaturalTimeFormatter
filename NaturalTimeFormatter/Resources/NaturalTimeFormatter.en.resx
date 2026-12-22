@@ -48,4 +48,11 @@
 	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>on Friday at {0}</value></data>
 	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>on Saturday at {0}</value></data>
 	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>on Sunday at {0}</value></data>
+	<data name="LastDayOfWeekAt_Monday" xml:space="preserve"><value>last Monday at {0}</value></data>
+	<data name="LastDayOfWeekAt_Tuesday" xml:space="preserve"><value>last Tuesday at {0}</value></data>
+	<data name="LastDayOfWeekAt_Wednesday" xml:space="preserve"><value>last Wednesday at {0}</value></data>
+	<data name="LastDayOfWeekAt_Thursday" xml:space="preserve"><value>last Thursday at {0}</value></data>
+	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>last Friday at {0}</value></data>
+	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>last Saturday at {0}</value></data>
+	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>last Sunday at {0}</value></data>
 </root>

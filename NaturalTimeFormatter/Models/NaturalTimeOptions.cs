@@ -13,7 +13,8 @@
 
         /// <summary>
         /// When true, times 3 to 6 calendar days away are shown with the day of the week,
-        /// such as "on Friday at 14:20", instead of "3 days ago" or "in 5 days". Default false.
+        /// such as "on Friday at 14:20" or "last Friday at 14:20", instead of "in 5 days" or
+        /// "3 days ago". Default false.
         /// </summary>
         public bool UseDayOfWeek { get; set; }
 

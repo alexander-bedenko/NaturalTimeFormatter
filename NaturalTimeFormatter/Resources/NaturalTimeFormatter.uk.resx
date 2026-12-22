@@ -72,4 +72,11 @@
 	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>у п'ятницю о {0}</value></data>
 	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>у суботу о {0}</value></data>
 	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>у неділю о {0}</value></data>
+	<data name="LastDayOfWeekAt_Monday" xml:space="preserve"><value>минулого понеділка о {0}</value></data>
+	<data name="LastDayOfWeekAt_Tuesday" xml:space="preserve"><value>минулого вівторка о {0}</value></data>
+	<data name="LastDayOfWeekAt_Wednesday" xml:space="preserve"><value>минулої середи о {0}</value></data>
+	<data name="LastDayOfWeekAt_Thursday" xml:space="preserve"><value>минулого четверга о {0}</value></data>
+	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>минулої п'ятниці о {0}</value></data>
+	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>минулої суботи о {0}</value></data>
+	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>минулої неділі о {0}</value></data>
 </root>

@@ -48,4 +48,11 @@
 	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>金曜日の{0}</value></data>
 	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>土曜日の{0}</value></data>
 	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>日曜日の{0}</value></data>
+	<data name="LastDayOfWeekAt_Monday" xml:space="preserve"><value>この前の月曜日の{0}</value></data>
+	<data name="LastDayOfWeekAt_Tuesday" xml:space="preserve"><value>この前の火曜日の{0}</value></data>
+	<data name="LastDayOfWeekAt_Wednesday" xml:space="preserve"><value>この前の水曜日の{0}</value></data>
+	<data name="LastDayOfWeekAt_Thursday" xml:space="preserve"><value>この前の木曜日の{0}</value></data>
+	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>この前の金曜日の{0}</value></data>
+	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>この前の土曜日の{0}</value></data>
+	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>この前の日曜日の{0}</value></data>
 </root>

@@ -48,4 +48,11 @@
 	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>perjantaina klo {0}</value></data>
 	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>lauantaina klo {0}</value></data>
 	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>sunnuntaina klo {0}</value></data>
+	<data name="LastDayOfWeekAt_Monday" xml:space="preserve"><value>viime maanantaina klo {0}</value></data>
+	<data name="LastDayOfWeekAt_Tuesday" xml:space="preserve"><value>viime tiistaina klo {0}</value></data>
+	<data name="LastDayOfWeekAt_Wednesday" xml:space="preserve"><value>viime keskiviikkona klo {0}</value></data>
+	<data name="LastDayOfWeekAt_Thursday" xml:space="preserve"><value>viime torstaina klo {0}</value></data>
+	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>viime perjantaina klo {0}</value></data>
+	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>viime lauantaina klo {0}</value></data>
+	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>viime sunnuntaina klo {0}</value></data>
 </root>

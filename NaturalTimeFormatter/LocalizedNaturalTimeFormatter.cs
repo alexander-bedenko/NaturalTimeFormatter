@@ -132,7 +132,7 @@ namespace NaturalTimeFormatter
                 return string.Format(_("DayAfterTomorrowAt"), time);
 
             if (_useDayOfWeek && Math.Abs((inputDate - referenceDate).TotalDays) < 7)
-                return string.Format(_($"DayOfWeekAt_{inputTime.DayOfWeek}"), time);
+                return string.Format(_($"{(isFuture ? "DayOfWeekAt" : "LastDayOfWeekAt")}_{inputTime.DayOfWeek}"), time);
 
             if (absDelta.TotalDays < 7)
             {

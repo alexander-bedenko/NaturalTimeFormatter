@@ -48,4 +48,11 @@
 	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>금요일 {0}</value></data>
 	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>토요일 {0}</value></data>
 	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>일요일 {0}</value></data>
+	<data name="LastDayOfWeekAt_Monday" xml:space="preserve"><value>지난 월요일 {0}</value></data>
+	<data name="LastDayOfWeekAt_Tuesday" xml:space="preserve"><value>지난 화요일 {0}</value></data>
+	<data name="LastDayOfWeekAt_Wednesday" xml:space="preserve"><value>지난 수요일 {0}</value></data>
+	<data name="LastDayOfWeekAt_Thursday" xml:space="preserve"><value>지난 목요일 {0}</value></data>
+	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>지난 금요일 {0}</value></data>
+	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>지난 토요일 {0}</value></data>
+	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>지난 일요일 {0}</value></data>
 </root>

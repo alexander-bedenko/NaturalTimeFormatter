@@ -48,4 +48,11 @@
 	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>cuma {0}</value></data>
 	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>cumartesi {0}</value></data>
 	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>pazar {0}</value></data>
+	<data name="LastDayOfWeekAt_Monday" xml:space="preserve"><value>geçen pazartesi {0}</value></data>
+	<data name="LastDayOfWeekAt_Tuesday" xml:space="preserve"><value>geçen salı {0}</value></data>
+	<data name="LastDayOfWeekAt_Wednesday" xml:space="preserve"><value>geçen çarşamba {0}</value></data>
+	<data name="LastDayOfWeekAt_Thursday" xml:space="preserve"><value>geçen perşembe {0}</value></data>
+	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>geçen cuma {0}</value></data>
+	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>geçen cumartesi {0}</value></data>
+	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>geçen pazar {0}</value></data>
 </root>

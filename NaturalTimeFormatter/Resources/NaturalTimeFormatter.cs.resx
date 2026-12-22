@@ -54,4 +54,11 @@
 	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>v pátek v {0}</value></data>
 	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>v sobotu v {0}</value></data>
 	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>v neděli v {0}</value></data>
+	<data name="LastDayOfWeekAt_Monday" xml:space="preserve"><value>minulé pondělí v {0}</value></data>
+	<data name="LastDayOfWeekAt_Tuesday" xml:space="preserve"><value>minulé úterý v {0}</value></data>
+	<data name="LastDayOfWeekAt_Wednesday" xml:space="preserve"><value>minulou středu v {0}</value></data>
+	<data name="LastDayOfWeekAt_Thursday" xml:space="preserve"><value>minulý čtvrtek v {0}</value></data>
+	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>minulý pátek v {0}</value></data>
+	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>minulou sobotu v {0}</value></data>
+	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>minulou neděli v {0}</value></data>
 </root>

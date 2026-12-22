@@ -23,7 +23,7 @@ Fully localized and suitable for use in:
 - 🔢 Correct plural forms for Slavic languages (ru, uk, be, pl, cs) (`1 минуту`, `2 минуты`, `5 минут`)
 - 🌍 Localization support (currently: `ru`, `en`, `de`, `pl`, `fr`, `es`, `it`, `nl`, `be`, `uk`, `cs`, `pt`, `sv`, `fi`, `tr`, `ko`, `ja`, `zh`; unknown cultures fall back to English)
 - 🧩 Extensible formatter interface
-- 📅 Optional day-of-week (`on Friday at 14:20`, `в пятницу в 14:20`) and full-date modes
+- 📅 Optional day-of-week (`on Friday at 14:20`, `last Friday at 14:20`) and full-date modes
 - 💡 Suitable for both frontend and backend projects
 - 📦 Lightweight — no external dependencies
 - 🖥️ Targets .NET 8 and .NET Standard 2.0; tested on .NET 8, .NET 10 and .NET Framework 4.8
@@ -50,7 +50,8 @@ Console.WriteLine(formatter.Format(now.AddDays(1), now));               // "за
 ```csharp
 var formatter = NaturalTime.CreateFormatter(new CultureInfo("en"), new NaturalTimeOptions
 {
-    // 3–6 calendar days away: "on Friday at 14:20" instead of "3 days ago"
+    // 3–6 calendar days away: "on Friday at 14:20" instead of "in 4 days",
+    // "last Friday at 14:20" instead of "3 days ago"
     UseDayOfWeek = true,
 
     // A year or more away: "11 May 2024 at 12:00" instead of "a year ago"
@@ -63,7 +64,7 @@ var german = NaturalTime.CreateFormatter(new NaturalTimeOptions { Language = "de
 
 | Option | Default | Effect |
 |---|---|---|
-| `UseDayOfWeek` | `false` | Times 3–6 calendar days away are shown as a weekday with the time. |
+| `UseDayOfWeek` | `false` | Times 3–6 calendar days away are shown as a weekday with the time; past ones read "last Friday". |
 | `AbsoluteDateAfter` | `null` | Times at least this far away are shown as a full date in the culture's format. |
 | `Language` | `null` | Culture name used by `CreateFormatter(NaturalTimeOptions)`; `null` means the current UI culture. |
 

@@ -48,4 +48,11 @@
 	<data name="DayOfWeekAt_Friday" xml:space="preserve"><value>op vrijdag om {0}</value></data>
 	<data name="DayOfWeekAt_Saturday" xml:space="preserve"><value>op zaterdag om {0}</value></data>
 	<data name="DayOfWeekAt_Sunday" xml:space="preserve"><value>op zondag om {0}</value></data>
+	<data name="LastDayOfWeekAt_Monday" xml:space="preserve"><value>afgelopen maandag om {0}</value></data>
+	<data name="LastDayOfWeekAt_Tuesday" xml:space="preserve"><value>afgelopen dinsdag om {0}</value></data>
+	<data name="LastDayOfWeekAt_Wednesday" xml:space="preserve"><value>afgelopen woensdag om {0}</value></data>
+	<data name="LastDayOfWeekAt_Thursday" xml:space="preserve"><value>afgelopen donderdag om {0}</value></data>
+	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>afgelopen vrijdag om {0}</value></data>
+	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>afgelopen zaterdag om {0}</value></data>
+	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>afgelopen zondag om {0}</value></data>
 </root>
