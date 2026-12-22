@@ -55,4 +55,18 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>afgelopen vrijdag om {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>afgelopen zaterdag om {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>afgelopen zondag om {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>{0} min. geleden</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>over {0} min.</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>{0} uur geleden</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>over {0} uur</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>{0} dgn geleden</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>over {0} dgn</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>{0} wk. geleden</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>over {0} wk.</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>{0} mnd. geleden</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>over {0} mnd.</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>{0} jr. geleden</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>over {0} jr.</value></data>
+	<data name="ShortDaysAgo_One" xml:space="preserve"><value>{0} dag geleden</value></data>
+	<data name="ShortInDays_One" xml:space="preserve"><value>over {0} dag</value></data>
 </root>

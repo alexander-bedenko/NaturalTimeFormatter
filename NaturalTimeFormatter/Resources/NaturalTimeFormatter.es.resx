@@ -55,4 +55,22 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>el viernes pasado a las {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>el sábado pasado a las {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>el domingo pasado a las {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>hace {0} min</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>en {0} min</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>hace {0} h</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>en {0} h</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>hace {0} días</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>en {0} días</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>hace {0} sem.</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>en {0} sem.</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>hace {0} meses</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>en {0} meses</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>hace {0} años</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>en {0} años</value></data>
+	<data name="ShortDaysAgo_One" xml:space="preserve"><value>hace {0} día</value></data>
+	<data name="ShortInDays_One" xml:space="preserve"><value>en {0} día</value></data>
+	<data name="ShortMonthsAgo_One" xml:space="preserve"><value>hace {0} mes</value></data>
+	<data name="ShortInMonths_One" xml:space="preserve"><value>en {0} mes</value></data>
+	<data name="ShortYearsAgo_One" xml:space="preserve"><value>hace {0} año</value></data>
+	<data name="ShortInYears_One" xml:space="preserve"><value>en {0} año</value></data>
 </root>

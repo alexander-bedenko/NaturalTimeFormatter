@@ -55,4 +55,22 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>venerdì scorso alle {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>sabato scorso alle {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>domenica scorsa alle {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>{0} min fa</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>tra {0} min</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>{0} h fa</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>tra {0} h</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>{0} gg fa</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>tra {0} gg</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>{0} sett. fa</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>tra {0} sett.</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>{0} mesi fa</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>tra {0} mesi</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>{0} anni fa</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>tra {0} anni</value></data>
+	<data name="ShortDaysAgo_One" xml:space="preserve"><value>{0} g fa</value></data>
+	<data name="ShortInDays_One" xml:space="preserve"><value>tra {0} g</value></data>
+	<data name="ShortMonthsAgo_One" xml:space="preserve"><value>{0} mese fa</value></data>
+	<data name="ShortInMonths_One" xml:space="preserve"><value>tra {0} mese</value></data>
+	<data name="ShortYearsAgo_One" xml:space="preserve"><value>{0} anno fa</value></data>
+	<data name="ShortInYears_One" xml:space="preserve"><value>tra {0} anno</value></data>
 </root>

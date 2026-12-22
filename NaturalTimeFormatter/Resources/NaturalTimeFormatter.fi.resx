@@ -55,4 +55,16 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>viime perjantaina klo {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>viime lauantaina klo {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>viime sunnuntaina klo {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>{0} min sitten</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>{0} min päästä</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>{0} t sitten</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>{0} t päästä</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>{0} pv sitten</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>{0} pv päästä</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>{0} vk sitten</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>{0} vk päästä</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>{0} kk sitten</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>{0} kk päästä</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>{0} v sitten</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>{0} v päästä</value></data>
 </root>

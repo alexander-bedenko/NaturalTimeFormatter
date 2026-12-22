@@ -55,4 +55,18 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>i fredags kl. {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>i lördags kl. {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>i söndags kl. {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>för {0} min sedan</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>om {0} min</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>för {0} tim sedan</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>om {0} tim</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>för {0} dagar sedan</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>om {0} dagar</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>för {0} v. sedan</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>om {0} v.</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>för {0} mån. sedan</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>om {0} mån.</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>för {0} år sedan</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>om {0} år</value></data>
+	<data name="ShortDaysAgo_One" xml:space="preserve"><value>för {0} dag sedan</value></data>
+	<data name="ShortInDays_One" xml:space="preserve"><value>om {0} dag</value></data>
 </root>

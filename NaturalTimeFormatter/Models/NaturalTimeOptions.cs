@@ -12,6 +12,12 @@
         public string? Language { get; set; }
 
         /// <summary>
+        /// Length of the phrases. <see cref="NaturalTimeStyle.Short"/> always gives a number and
+        /// an abbreviated unit, so <see cref="UseDayOfWeek"/> has no effect with it. Default Full.
+        /// </summary>
+        public NaturalTimeStyle Style { get; set; }
+
+        /// <summary>
         /// When true, times 3 to 6 calendar days away are shown with the day of the week,
         /// such as "on Friday at 14:20" or "last Friday at 14:20", instead of "in 5 days" or
         /// "3 days ago". Default false.

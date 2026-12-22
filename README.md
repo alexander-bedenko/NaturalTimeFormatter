@@ -23,6 +23,7 @@ Fully localized and suitable for use in:
 - 🔢 Correct plural forms for Slavic languages (ru, uk, be, pl, cs) (`1 минуту`, `2 минуты`, `5 минут`)
 - 🌍 Localization support (currently: `ru`, `en`, `de`, `pl`, `fr`, `es`, `it`, `nl`, `be`, `uk`, `cs`, `pt`, `sv`, `fi`, `tr`, `ko`, `ja`, `zh`; unknown cultures fall back to English)
 - 🧩 Extensible formatter interface
+- 🤏 Optional short style (`5 min ago`, `5 мин. назад`)
 - 📅 Optional day-of-week (`on Friday at 14:20`, `last Friday at 14:20`) and full-date modes
 - 💡 Suitable for both frontend and backend projects
 - 📦 Lightweight — no external dependencies
@@ -61,12 +62,16 @@ var formatter = NaturalTime.CreateFormatter(new CultureInfo("en"), new NaturalTi
     AbsoluteDateAfter = TimeSpan.FromDays(365),
 });
 
+// Short phrases for chats, lists and small screens: "5 min ago", "in 2 h", "1 d ago"
+var compact = NaturalTime.CreateFormatter(new CultureInfo("en"), new NaturalTimeOptions { Style = NaturalTimeStyle.Short });
+
 // Or take the culture from the options (null = CultureInfo.CurrentUICulture):
 var german = NaturalTime.CreateFormatter(new NaturalTimeOptions { Language = "de" });
 ```
 
 | Option | Default | Effect |
 |---|---|---|
+| `Style` | `Full` | `Short` gives a number and an abbreviated unit, also for yesterday and tomorrow; `UseDayOfWeek` then has no effect. |
 | `UseDayOfWeek` | `false` | Times 3–6 calendar days away are shown as a weekday with the time; past ones read "last Friday". |
 | `AbsoluteDateAfter` | `null` | Times at least this far away are shown as a full date in the culture's format. |
 | `Language` | `null` | Culture name used by `CreateFormatter(NaturalTimeOptions)`; `null` means the current UI culture. |

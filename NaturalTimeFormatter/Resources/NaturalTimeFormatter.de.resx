@@ -55,4 +55,18 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>letzten Freitag um {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>letzten Samstag um {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>letzten Sonntag um {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>vor {0} Min.</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>in {0} Min.</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>vor {0} Std.</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>in {0} Std.</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>vor {0} Tagen</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>in {0} Tagen</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>vor {0} Wo.</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>in {0} Wo.</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>vor {0} Mon.</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>in {0} Mon.</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>vor {0} J.</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>in {0} J.</value></data>
+	<data name="ShortDaysAgo_One" xml:space="preserve"><value>vor {0} Tag</value></data>
+	<data name="ShortInDays_One" xml:space="preserve"><value>in {0} Tag</value></data>
 </root>

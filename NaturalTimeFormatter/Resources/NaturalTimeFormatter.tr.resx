@@ -55,4 +55,16 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>geçen cuma {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>geçen cumartesi {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>geçen pazar {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>{0} dk. önce</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>{0} dk. sonra</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>{0} sa. önce</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>{0} sa. sonra</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>{0} gün önce</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>{0} gün sonra</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>{0} hf. önce</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>{0} hf. sonra</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>{0} ay önce</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>{0} ay sonra</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>{0} yıl önce</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>{0} yıl sonra</value></data>
 </root>

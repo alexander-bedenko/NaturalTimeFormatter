@@ -55,4 +55,16 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>刚过去的星期五 {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>刚过去的星期六 {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>刚过去的星期日 {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>{0} 分钟前</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>{0} 分钟后</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>{0} 小时前</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>{0} 小时后</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>{0} 天前</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>{0} 天后</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>{0} 周前</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>{0} 周后</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>{0} 个月前</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>{0} 个月后</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>{0} 年前</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>{0} 年后</value></data>
 </root>

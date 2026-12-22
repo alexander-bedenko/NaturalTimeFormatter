@@ -61,4 +61,24 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>minulý pátek v {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>minulou sobotu v {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>minulou neděli v {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>před {0} min</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>za {0} min</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>před {0} h</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>za {0} h</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>před {0} dny</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>za {0} dní</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>před {0} týd.</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>za {0} týd.</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>před {0} měs.</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>za {0} měs.</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>před {0} lety</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>za {0} let</value></data>
+	<data name="ShortDaysAgo_One" xml:space="preserve"><value>před {0} dnem</value></data>
+	<data name="ShortInDays_One" xml:space="preserve"><value>za {0} den</value></data>
+	<data name="ShortYearsAgo_One" xml:space="preserve"><value>před {0} rokem</value></data>
+	<data name="ShortInYears_One" xml:space="preserve"><value>za {0} rok</value></data>
+	<data name="ShortDaysAgo_Few" xml:space="preserve"><value>před {0} dny</value></data>
+	<data name="ShortInDays_Few" xml:space="preserve"><value>za {0} dny</value></data>
+	<data name="ShortYearsAgo_Few" xml:space="preserve"><value>před {0} lety</value></data>
+	<data name="ShortInYears_Few" xml:space="preserve"><value>za {0} roky</value></data>
 </root>

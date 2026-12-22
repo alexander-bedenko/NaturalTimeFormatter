@@ -79,4 +79,16 @@
 	<data name="LastDayOfWeekAt_Friday" xml:space="preserve"><value>минулої п'ятниці о {0}</value></data>
 	<data name="LastDayOfWeekAt_Saturday" xml:space="preserve"><value>минулої суботи о {0}</value></data>
 	<data name="LastDayOfWeekAt_Sunday" xml:space="preserve"><value>минулої неділі о {0}</value></data>
+	<data name="ShortMinutesAgo" xml:space="preserve"><value>{0} хв тому</value></data>
+	<data name="ShortInMinutes" xml:space="preserve"><value>через {0} хв</value></data>
+	<data name="ShortHoursAgo" xml:space="preserve"><value>{0} год тому</value></data>
+	<data name="ShortInHours" xml:space="preserve"><value>через {0} год</value></data>
+	<data name="ShortDaysAgo" xml:space="preserve"><value>{0} дн. тому</value></data>
+	<data name="ShortInDays" xml:space="preserve"><value>через {0} дн.</value></data>
+	<data name="ShortWeeksAgo" xml:space="preserve"><value>{0} тиж. тому</value></data>
+	<data name="ShortInWeeks" xml:space="preserve"><value>через {0} тиж.</value></data>
+	<data name="ShortMonthsAgo" xml:space="preserve"><value>{0} міс. тому</value></data>
+	<data name="ShortInMonths" xml:space="preserve"><value>через {0} міс.</value></data>
+	<data name="ShortYearsAgo" xml:space="preserve"><value>{0} р. тому</value></data>
+	<data name="ShortInYears" xml:space="preserve"><value>через {0} р.</value></data>
 </root>

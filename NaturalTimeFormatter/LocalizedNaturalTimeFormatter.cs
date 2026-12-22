@@ -12,6 +12,7 @@ namespace NaturalTimeFormatter
 
         private readonly CultureInfo _culture;
         private readonly Func<int, string?> _pluralForm;
+        private readonly bool _short;
         private readonly bool _useDayOfWeek;
         private readonly TimeSpan? _absoluteDateAfter;
 
@@ -24,6 +25,7 @@ namespace NaturalTimeFormatter
         {
             _culture = culture ?? throw new ArgumentNullException(nameof(culture));
             _pluralForm = GetPluralRule(culture);
+            _short = options?.Style == NaturalTimeStyle.Short;
             _useDayOfWeek = options?.UseDayOfWeek ?? false;
             _absoluteDateAfter = options?.AbsoluteDateAfter;
         }
@@ -75,7 +77,7 @@ namespace NaturalTimeFormatter
                         _ => null
                     };
                 default:
-                    return _ => null;
+                    return n => n == 1 ? "One" : null;
             }
         }
 
@@ -89,6 +91,20 @@ namespace NaturalTimeFormatter
             return ticks < DateTime.MinValue.Ticks || ticks > DateTime.MaxValue.Ticks
                 ? value
                 : value.ToOffset(offset);
+        }
+
+        private string FormatShort(TimeSpan distance, bool isFuture)
+        {
+            var days = distance.TotalDays;
+            var (unit, count) =
+                distance.TotalMinutes < 60 ? ("Minutes", distance.TotalMinutes) :
+                distance.TotalHours < 24 ? ("Hours", distance.TotalHours) :
+                days < 7 ? ("Days", days) :
+                days < 30 ? ("Weeks", days / 7) :
+                days < 360 ? ("Months", days / 30) :
+                ("Years", Math.Max(1, days / 365));
+
+            return Plural(isFuture ? $"ShortIn{unit}" : $"Short{unit}Ago", (int)count);
         }
 
         public string Format(DateTimeOffset inputTime, DateTimeOffset? referenceTime = null)
@@ -111,6 +127,11 @@ namespace NaturalTimeFormatter
             if (_absoluteDateAfter.HasValue && absDelta >= _absoluteDateAfter.Value)
             {
                 return inputTime.ToString(_("DateTimeFormat"), _culture);
+            }
+
+            if (_short)
+            {
+                return FormatShort(absDelta, isFuture);
             }
 
             if (absDelta.TotalMinutes < 60)

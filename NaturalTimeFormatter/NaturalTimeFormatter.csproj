@@ -9,7 +9,7 @@
 
   <PropertyGroup>
     <PackageId>NaturalTimeFormatter</PackageId>
-    <Version>2.1.0</Version>
+    <Version>2.2.0</Version>
     <Authors>Alexander Bedenko</Authors>
     <Description>Formats DateTime in a human-friendly localized natural language form.</Description>
     <PackageTags>datetime localization natural human-friendly</PackageTags>
@@ -18,7 +18,7 @@
     <RepositoryUrl>https://github.com/alexander-bedenko/NaturalTimeFormatter</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
-    <PackageReleaseNotes>With UseDayOfWeek, past dates now read "last Friday at 14:20" so they differ from upcoming ones ("on Friday at 14:20"), in all 18 languages. Fixed: times whose UTC offset differs from the reference time could show the wrong day and hour. Behavior change: days and clock times are now always shown in the reference time's offset (the local time zone by default), not in the offset of the input.</PackageReleaseNotes>
+    <PackageReleaseNotes>New: NaturalTimeOptions.Style = NaturalTimeStyle.Short gives compact phrases such as "5 min ago", "in 2 h" and "1 d ago" in all 18 languages. The default style is unchanged.</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>
