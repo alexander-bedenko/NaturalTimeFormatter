@@ -26,7 +26,7 @@ namespace NaturalTimeFormatter.UnitTests
         [InlineData("en", 7 * 1440, "in 1 wk")]
         [InlineData("en", -30 * 1440, "1 mo ago")]
         [InlineData("en", -362 * 1440, "1 yr ago")]
-        [InlineData("hu", -5, "5 min ago")]
+        [InlineData("et", -5, "5 min ago")]
         [InlineData("ru", -5, "5 мин. назад")]
         [InlineData("ru", 120, "через 2 ч")]
         [InlineData("ru", -365 * 1440, "1 г. назад")]
@@ -51,6 +51,7 @@ namespace NaturalTimeFormatter.UnitTests
         [InlineData("de")] [InlineData("fr")] [InlineData("es")] [InlineData("it")] [InlineData("nl")] [InlineData("pt")]
         [InlineData("sv")] [InlineData("fi")] [InlineData("tr")] [InlineData("ru")] [InlineData("uk")] [InlineData("be")]
         [InlineData("pl")] [InlineData("cs")] [InlineData("ja")] [InlineData("ko")] [InlineData("zh")]
+        [InlineData("zh-Hant")] [InlineData("vi")] [InlineData("id")] [InlineData("hi")] [InlineData("ro")] [InlineData("hu")]
         public void ShouldTranslateEveryUnit(string culture)
         {
             foreach (var days in Days)

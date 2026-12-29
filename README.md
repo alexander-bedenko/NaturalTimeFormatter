@@ -21,7 +21,7 @@ Fully localized and suitable for use in:
 
 - ✅ Easy-to-read natural time formatting
 - 🔢 Correct plural forms for Slavic languages (ru, uk, be, pl, cs) (`1 минуту`, `2 минуты`, `5 минут`)
-- 🌍 Localization support (currently: `ru`, `en`, `de`, `pl`, `fr`, `es`, `it`, `nl`, `be`, `uk`, `cs`, `pt`, `sv`, `fi`, `tr`, `ko`, `ja`, `zh`; unknown cultures fall back to English)
+- 🌍 Localization support (currently: `ru`, `en`, `de`, `pl`, `fr`, `es`, `it`, `nl`, `be`, `uk`, `cs`, `pt`, `sv`, `fi`, `tr`, `ko`, `ja`, `zh`, `zh-Hant`, `vi`, `id`, `hi`, `ro`, `hu`; unknown cultures fall back to English)
 - 🧩 Extensible formatter interface
 - 🤏 Optional short style (`5 min ago`, `5 мин. назад`)
 - 📅 Optional day-of-week (`on Friday at 14:20`, `last Friday at 14:20`) and full-date modes

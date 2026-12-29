@@ -25,9 +25,9 @@
 	<data name="DayAfterTomorrowAt" xml:space="preserve"><value>后天 {0}</value></data>
 	<data name="DaysAgo" xml:space="preserve"><value>{0} 天前</value></data>
 	<data name="InDays" xml:space="preserve"><value>{0} 天后</value></data>
-	<data name="MonthAgo" xml:space="preserve"><value>一月前</value></data>
+	<data name="MonthAgo" xml:space="preserve"><value>一个月前</value></data>
 	<data name="MonthsAgo" xml:space="preserve"><value>{0} 个月前</value></data>
-	<data name="InMonth" xml:space="preserve"><value>一月后</value></data>
+	<data name="InMonth" xml:space="preserve"><value>一个月后</value></data>
 	<data name="InMonths" xml:space="preserve"><value>{0} 个月后</value></data>
 	<data name="YearAgo" xml:space="preserve"><value>一年前</value></data>
 	<data name="YearsAgo" xml:space="preserve"><value>{0} 年前</value></data>

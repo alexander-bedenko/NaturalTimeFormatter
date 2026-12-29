@@ -76,6 +76,9 @@ namespace NaturalTimeFormatter
                         >= 2 and <= 4 => "Few",
                         _ => null
                     };
+                case "ro":
+                    // "5 minute" and "105 minute", but "20 de minute".
+                    return n => n == 1 ? "One" : n % 100 is >= 1 and <= 19 ? "Few" : null;
                 default:
                     return n => n == 1 ? "One" : null;
             }

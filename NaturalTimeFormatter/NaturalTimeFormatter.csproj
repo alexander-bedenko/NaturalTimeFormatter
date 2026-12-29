@@ -9,7 +9,7 @@
 
   <PropertyGroup>
     <PackageId>NaturalTimeFormatter</PackageId>
-    <Version>2.2.0</Version>
+    <Version>2.3.0</Version>
     <Authors>Alexander Bedenko</Authors>
     <Description>Formats DateTime in a human-friendly localized natural language form.</Description>
     <PackageTags>datetime localization natural human-friendly</PackageTags>
@@ -18,7 +18,7 @@
     <RepositoryUrl>https://github.com/alexander-bedenko/NaturalTimeFormatter</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PublishRepositoryUrl>true</PublishRepositoryUrl>
-    <PackageReleaseNotes>New: NaturalTimeOptions.Style = NaturalTimeStyle.Short gives compact phrases such as "5 min ago", "in 2 h" and "1 d ago" in all 18 languages. The default style is unchanged.</PackageReleaseNotes>
+    <PackageReleaseNotes>New languages: Traditional Chinese (zh-Hant, used for zh-TW and zh-HK), Vietnamese, Indonesian, Hindi, Romanian and Hungarian. Fixed: Simplified Chinese "a month ago" read "before January".</PackageReleaseNotes>
   </PropertyGroup>
 
   <ItemGroup>

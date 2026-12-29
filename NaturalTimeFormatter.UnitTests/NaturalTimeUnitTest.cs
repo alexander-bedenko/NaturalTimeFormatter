@@ -101,7 +101,7 @@ namespace NaturalTimeFormatter.UnitTests
         [InlineData("sv", 2 * 24 * 60, "i övermorgon kl. 12:00")]
         [InlineData("fi", -5, "5 minuuttia sitten")]
         [InlineData("fi", 3 * 60, "3 tunnin päästä")]
-        [InlineData("hu", -5, "5 minutes ago")]
+        [InlineData("et", -5, "5 minutes ago")]
         [InlineData("", -5, "5 minutes ago")]
         public void ShouldFormatOtherLanguages(string culture, int minutes, string expected)
         {

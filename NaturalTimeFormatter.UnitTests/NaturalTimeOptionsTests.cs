@@ -25,8 +25,8 @@ namespace NaturalTimeFormatter.UnitTests
         [InlineData("fi", -5, "viime tiistaina klo 12.00")]
         [InlineData("uk", 5, "у п'ятницю о 12:00")]
         [InlineData("ja", 5, "金曜日の12:00")]
-        [InlineData("hu", 5, "on Friday at 12:00")]
-        [InlineData("hu", -3, "last Thursday at 12:00")]
+        [InlineData("et", 5, "on Friday at 12:00")]
+        [InlineData("et", -3, "last Thursday at 12:00")]
         [InlineData("ru", 4, "в четверг в 12:00")]
         [InlineData("ru", -4, "в прошлую среду в 12:00")]
         [InlineData("cs", 3, "ve středu v 12:00")]
@@ -45,6 +45,7 @@ namespace NaturalTimeFormatter.UnitTests
         [InlineData("en")] [InlineData("de")] [InlineData("fr")] [InlineData("es")] [InlineData("it")] [InlineData("nl")]
         [InlineData("pt")] [InlineData("sv")] [InlineData("fi")] [InlineData("tr")] [InlineData("ru")] [InlineData("uk")]
         [InlineData("be")] [InlineData("pl")] [InlineData("cs")] [InlineData("ja")] [InlineData("ko")] [InlineData("zh")]
+        [InlineData("zh-Hant")] [InlineData("vi")] [InlineData("id")] [InlineData("hi")] [InlineData("ro")] [InlineData("hu")]
         public void ShouldPhraseEveryPastAndFutureWeekdayDifferently(string culture)
         {
             var formatter = NaturalTime.CreateFormatter(new CultureInfo(culture), new NaturalTimeOptions { UseDayOfWeek = true });
